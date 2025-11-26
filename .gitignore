@@ -1,0 +1,21 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Arquivos de certificado e chave privada (NUNCA subir!)
+cert.pem
+key.pem
+
+# Arquivos gerados automaticamente
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.cache
